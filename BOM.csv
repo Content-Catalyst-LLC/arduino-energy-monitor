@@ -1,0 +1,10 @@
+Component,Example,Qty,Notes
+Arduino Uno,ATmega328P,1,Arduino Nano also acceptable
+INA219 Current/Voltage Sensor,INA219 breakout,1,I2C sensor for low-voltage DC monitoring
+Breadboard,Standard,1,Optional depending on assembly method
+Jumper Wires,Male/Female,10,As needed
+DC Power Source,Low-voltage DC supply,1,Match sensor and load limits
+Test Load,Resistive or small DC device,1,For validation
+Display,16x2 LCD or OLED,1,Optional
+SD Card Module,Standard SPI module,1,Optional for logging
+Enclosure,Dry housing,1,Optional for deployment
